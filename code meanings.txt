@@ -1,0 +1,3 @@
+J==WORD     			actual word
+F==_ _ _ _			word to be guessed
+F1== W O R D --> 0 O R D	converted/replacement word
